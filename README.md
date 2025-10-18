@@ -51,18 +51,14 @@ npm install
 npm run dev
 ```
 
-## 📝 Projektdetails
-
-- 📅 Zeitraum: 04.03.2025 – 07.03.2025
-- 📍 Ort: Lübeck
-- 👨‍🏫 Dozent: Hakan Sisman
-- 🧪 Maximale Punktzahl: 100
-- 🧰 Hilfsmittel: PC, beliebige Software
 
 ## 🏁 Optional
 
 - Externes Backend zur persistente Datenspeicherung (statt LocalStorage)
 
 ---
+## Referenz
+
+Dieses Projekt entstand im Rahmen meiner Weiterbildung zur Frontend-Entwicklerin. Es demonstriert die Umsetzung einer Single-Page-Anwendung mit React, React Router und State Management.
 
 **📄 Erstellt von Khouloud Sghaier – React Weiterbildung Projekt**  
