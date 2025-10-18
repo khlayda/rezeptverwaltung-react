@@ -1,0 +1,56 @@
+/* Sidebar-Container */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  width: 200px;
+  background: linear-gradient(to bottom, #fff5f7 , #e9ecef); /* Weicher Farbverlauf */
+  border-right: 1px solid #dee2e6;
+  padding: 1.5rem 1rem;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  background-color: #fff5f7 ;
+}
+
+/* Logo oder Titel */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #6f42c1; /* Violett */
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Liste der Navigationslinks */
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  margin-bottom: 1rem;
+}
+
+/* Styling der Links */
+.nav-links a {
+  text-decoration: none;
+  font-size: 1rem;
+  color: #343a40;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+}
+
+/* Hover-Effekt */
+.nav-links a:hover {
+  background-color: #d6d8db;
+  color: #6f42c1;
+  font-weight: 500;
+}

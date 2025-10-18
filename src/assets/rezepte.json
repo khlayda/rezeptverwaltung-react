@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "titel": "Berberischer Couscous mit Minze",
+    "beschreibung": "Ein aromatisches nordafrikanisches Gericht mit einer frischen Minznote.",
+    "bild": "couscous.jpg",
+    "zutaten": ["Couscous", "Karotten", "Zucchini", "Kichererbsen", "Minze", "Olivenöl", "Gewürze"],
+    "zubereitung": [
+      "Das Gemüse in Würfel schneiden.",
+      "Couscous nach Packungsanweisung zubereiten.",
+      "Gemüse mit Olivenöl und Gewürzen anbraten.",
+      "Kichererbsen und Minze hinzufügen.",
+      "Alles mit dem Couscous vermengen und servieren."
+    ]
+  },
+  {
+    "id": 2,
+    "titel": "Dattelkugeln mit Orangenblütenwasser",
+    "beschreibung": "Süße, gesunde Energiekugeln mit orientalischem Flair.",
+    "bild": "datteln.jpg",
+    "zutaten": ["Datteln", "Mandeln", "Orangenblütenwasser", "Kokosraspeln"],
+    "zubereitung": [
+      "Datteln entkernen und fein hacken.",
+      "Mandeln mahlen und mit Datteln vermengen.",
+      "Mit Orangenblütenwasser abschmecken.",
+      "Kugeln formen und in Kokosraspeln wälzen.",
+      "Kühl stellen und genießen."
+    ]
+  },
+  {
+    "id": 3,
+    "titel": "Tunesisches Fricassée",
+    "beschreibung": "Frittierter Snack mit Thunfisch, Ei, Kartoffeln und Harissa – aus Tunesien.",
+    "bild": "fricassee.jpg",
+    "zutaten": ["Mehl", "Hefe", "Wasser", "Salz", "Thunfisch", "Oliven", "Kartoffeln", "Eier", "Harissa"],
+    "zubereitung": [
+      "Teig aus Mehl, Hefe, Wasser und Salz zubereiten und ruhen lassen.",
+      "Kleine Teigstücke frittieren.",
+      "Frittierte Brötchen aufschneiden.",
+      "Mit gekochten Kartoffeln, Eiern, Thunfisch, Harissa und Oliven füllen.",
+      "Warm servieren."
+    ]
+  },
+  {
+    "id": 4,
+    "titel": "Hausgemachte Spaghetti Bolognese",
+    "beschreibung": "Ein klassisches italienisches Nudelgericht mit Fleischsauce.",
+    "bild": "spaghetti.jpg",
+    "zutaten": ["Spaghetti", "Hackfleisch", "Tomatensauce", "Zwiebel", "Knoblauch", "Olivenöl"],
+    "zubereitung": [
+      "Spaghetti in Salzwasser kochen.",
+      "Zwiebeln und Knoblauch anbraten.",
+      "Hackfleisch hinzufügen und anbraten.",
+      "Tomatensauce dazugeben und köcheln lassen.",
+      "Mit den Spaghetti servieren."
+    ]
+  },
+  {
+    "id": 5,
+    "titel": "Brik – Tunesisches Teigpäckchen mit Ei",
+    "beschreibung": "Knusprige Teigtasche mit Ei – ein klassischer Streetfood-Snack aus Tunesien.",
+    "bild": "brik.jpg",
+    "zutaten": ["Brikteig", "Eier", "Thunfisch", "Petersilie", "Zwiebel", "Öl zum Frittieren"],
+    "zubereitung": [
+      "Brikteig auslegen.",
+      "Thunfisch, Petersilie und Zwiebel auf dem Teig verteilen.",
+      "Ein rohes Ei in die Mitte geben.",
+      "Teig falten und sofort in heißem Öl frittieren.",
+      "Heiß servieren."
+    ]
+  },
+  {
+    "id": 6,
+    "titel": "Shakshuka mit Paprika",
+    "beschreibung": "Nordafrikanisches Gericht aus pochierten Eiern in pikanter Tomaten-Paprika-Sauce.",
+    "bild": "chakchouka.jpg",
+    "zutaten": ["Eier", "Tomaten", "Paprika", "Zwiebel", "Knoblauch", "Kreuzkümmel", "Olivenöl"],
+    "zubereitung": [
+      "Zwiebeln und Knoblauch anbraten.",
+      "Paprika hinzufügen und weich dünsten.",
+      "Tomaten und Gewürze dazugeben und köcheln lassen.",
+      "Eier aufschlagen und in der Sauce pochieren.",
+      "Mit Brot servieren."
+    ]
+  }
+]

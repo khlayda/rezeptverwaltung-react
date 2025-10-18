@@ -1,0 +1,91 @@
+.favoriten-container {
+  padding: 2rem;
+  background: linear-gradient(to right, #fce4ec, #f8bbd0);
+  min-height: 100vh;
+}
+
+.favoriten-container h1 {
+  text-align: center;
+  color: #c2185b;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.favoriten-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.favoriten-karte p {
+  flex-grow: 1;
+}
+.favoriten-karte  {
+
+  
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+align-items: center;
+}
+
+.favoriten-karte:hover {
+  transform: translateY(-5px);
+}
+
+.favoriten-bild {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+}
+
+.favoriten-inhalt {
+  flex: 1;
+  padding: 10px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.favoriten-inhalt h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.favoriten-inhalt p {
+  font-size: 0.95rem;
+  color: #666;
+  flex-grow: 1;
+}
+
+.entfernen-button {
+  margin-top: 0.5rem;
+  padding: 0.4rem 1rem;
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.entfernen-button:hover {
+  background-color: #c2185b;
+}
+.favoriten-liste {
+display: flex;
+flex-wrap: wrap;
+gap: 1.5rem;
+justify-content: center;
+padding: 1rem;
+}
+
+.favoriten-eintrag{
+  width: 300px;
+}

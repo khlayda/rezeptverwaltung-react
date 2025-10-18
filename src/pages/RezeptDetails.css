@@ -1,0 +1,68 @@
+/* Stil für das RezeptDetails-Komponentenlayout */
+.rezept-details-container {
+  padding: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: linear-gradient(to right, #ffe4e1, #fce4ec);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Titel stil */
+.rezept-details-container h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Beschreibung stil */
+.rezept-details-container p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* Bild stil */
+.rezept-details-container img,
+.rezept-bild {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin: 20px auto;
+}
+
+/* Zutaten & Zubereitung Listen */
+.rezept-details-container ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.rezept-details-container li {
+  margin-bottom: 5px;
+}
+
+/* Rückkehr-Link */
+.rezept-details-container a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #7b1fa2;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.rezept-details-container a:hover {
+  text-decoration: underline;
+}
+.rezept-details-bild {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+

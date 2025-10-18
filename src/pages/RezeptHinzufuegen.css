@@ -1,0 +1,73 @@
+/* Stil für das Formularcontainer */
+.formular-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Überschrift */
+.formular-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Formular-Layout */
+.rezept-formular {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Labels */
+.rezept-formular label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  color: #444;
+}
+
+/* Eingabefelder */
+.rezept-formular input,
+.rezept-formular textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Textarea-Größe */
+.rezept-formular textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Button */
+.rezept-formular button {
+  padding: 0.8rem;
+  background-color: #8e44ad;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.rezept-formular button:hover {
+  background-color: #732d91;
+}
+
+/* Bildvorschau */
+.bild-vorschau img {
+  margin-top: 0.5rem;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}

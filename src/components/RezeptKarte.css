@@ -1,0 +1,80 @@
+.rezept-karte {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.rezept-karte img {
+  width: 100%;
+  height: 180px; /* ثابتة لكل الصور */
+  object-fit: cover; /* باش تقصّ وتنسّق الصورة */
+  display: block;
+}
+
+.rezept-karte h3 {
+  font-size: 1.1rem;
+  padding: 0.5rem;
+}
+
+.rezept-karte p {
+  padding: 0 0.5rem 0.5rem;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.rezept-karte button {
+  background-color: #8e44ad;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  margin: 0.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.rezept-karte button:hover {
+  background-color: #732d91;
+}
+.rezept-buttons {
+  background-color: #a855f7;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  text-decoration: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.rezept-button {
+  background-color: #a855f7;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  text-decoration: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 120px;
+  text-align: center;
+}
+
+.rezept-button:hover {
+  background-color: #9333ea; 
+}
+.karten-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
